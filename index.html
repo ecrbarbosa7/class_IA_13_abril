@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canon Prestige Collection</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo-area">
+      <span class="logo-badge">C</span>
+      <div>
+        <h1 class="brand">Canon Prestige</h1>
+        <p class="brand-sub">Vintage Premium Collection</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#hero">Início</a>
+      <a href="#colecao">Coleção</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="top-actions">
+      <button id="btnAbrirAuth" class="btn btn-outline">Login / Registro</button>
+      <button id="btnCarrinho" class="btn btn-gold cart-btn">
+        Carrinho
+        <span id="contadorCarrinho" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Equipamento de prestígio para criadores exigentes</p>
+        <h2>Capture o extraordinário com a elegância intemporal da Canon.</h2>
+        <p class="hero-text">
+          Descubra uma seleção premium de câmaras Canon profissionais,
+          pensadas para fotografia, vídeo e criadores que procuram desempenho,
+          confiança e presença visual de alto nível.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#colecao" class="btn btn-gold">Explorar coleção</a>
+          <a href="#contacto" class="btn btn-dark">Pedir aconselhamento</a>
+        </div>
+
+        <div class="hero-points">
+          <div class="point-card">
+            <strong>Qualidade profissional</strong>
+            <span>Imagem, detalhe e fiabilidade.</span>
+          </div>
+          <div class="point-card">
+            <strong>Experiência premium</strong>
+            <span>Design pensado para conversão.</span>
+          </div>
+          <div class="point-card">
+            <strong>Suporte dedicado</strong>
+            <span>Escolha certa para o teu perfil.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-card">
+          <img
+            src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80"
+            alt="Câmara fotográfica premium"
+          />
+          <div class="hero-image-overlay">
+            <span>Canon Signature Series</span>
+            <strong>Precisão. Prestígio. Performance.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLEÇÃO -->
+    <section id="colecao" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Coleção</p>
+          <h3>Escolha a câmara ideal para o teu próximo projeto</h3>
+        </div>
+
+        <div class="controls">
+          <input
+            type="text"
+            id="inputBusqueda"
+            class="input"
+            placeholder="Pesquisar câmara..."
+          />
+
+          <select id="filtroCategoria" class="select">
+            <option value="todos">Todas as categorias</option>
+            <option value="mirrorless">Mirrorless</option>
+            <option value="dslr">DSLR</option>
+            <option value="compacta">Compacta</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productosGrid" class="products-grid"></div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Galeria</p>
+          <h3>Inspiração visual para fotografia e vídeo</h3>
+        </div>
+      </div>
+
+      <div id="galeriaGrid" class="gallery-grid"></div>
+    </section>
+
+    <!-- SECÇÃO DE VENDA -->
+    <section class="section sale-section">
+      <div class="sale-card">
+        <div class="sale-text">
+          <p class="eyebrow">Oferta destacada</p>
+          <h3>Pack Creator Pro Canon</h3>
+          <p>
+            Um conjunto pensado para criadores que procuram performance,
+            versatilidade e apresentação premium desde o primeiro projeto.
+          </p>
+          <ul class="sale-list">
+            <li>Corpo Canon mirrorless premium</li>
+            <li>Lente versátil incluída</li>
+            <li>Bolsa de transporte</li>
+            <li>Suporte de arranque rápido</li>
+          </ul>
+          <button id="btnComprarPack" class="btn btn-gold">Comprar pack</button>
+        </div>
+
+        <div class="sale-price-card">
+          <span class="sale-tag">Pack especial</span>
+          <strong>2.999€</strong>
+          <p>Ideal para fotografia profissional e criação de conteúdo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h3>Fala connosco e recebe uma recomendação personalizada</h3>
+        </div>
+      </div>
+
+      <form id="formContacto" class="contact-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nombre">Nome</label>
+            <input type="text" id="nombre" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Telefone</label>
+            <input type="text" id="telefono" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label for="interes">Interesse</label>
+            <select id="interes" class="select">
+              <option value="">Escolher...</option>
+              <option value="fotografia">Fotografia</option>
+              <option value="video">Vídeo</option>
+              <option value="conteudo">Criação de conteúdo</option>
+              <option value="profissional">Uso profissional</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="presupuesto">Orçamento</label>
+            <select id="presupuesto" class="select">
+              <option value="">Escolher...</option>
+              <option value="1000-2000">1000€ - 2000€</option>
+              <option value="2000-3000">2000€ - 3000€</option>
+              <option value="3000-5000">3000€ - 5000€</option>
+              <option value="5000+">5000€+</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group-full">
+            <label for="mensaje">Mensagem</label>
+            <textarea id="mensaje" class="textarea" rows="5"></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gold">Enviar pedido</button>
+        </div>
+
+        <p id="mensajeContacto" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Canon Prestige Collection — experiência premium para criadores modernos.</p>
+  </footer>
+
+  <!-- MODAL PRODUTO -->
+  <div id="modalProducto" class="modal hidden">
+    <div class="modal-box modal-product">
+      <button class="modal-close" id="cerrarModalProducto">×</button>
+      <div id="contenidoModalProducto"></div>
+    </div>
+  </div>
+
+  <!-- MODAL AUTH -->
+  <div id="modalAuth" class="modal hidden">
+    <div class="modal-box">
+      <button class="modal-close" id="cerrarModalAuth">×</button>
+
+      <div class="tabs">
+        <button id="tabLogin" class="tab active">Login</button>
+        <button id="tabRegistro" class="tab">Registro</button>
+      </div>
+
+      <div id="panelLogin" class="tab-panel">
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" class="input" />
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" class="input" />
+        </div>
+
+        <button id="btnLogin" class="btn btn-gold full">Entrar</button>
+        <p id="mensajeLogin" class="form-message"></p>
+      </div>
+
+      <div id="panelRegistro" class="tab-panel hidden">
+        <div class="form-group">
+          <label for="registroNombre">Nome</label>
+          <input type="text" id="registroNombre" class="input" />
+        </div>
+
+        <div class="form-group">
+          <label for="registroEmail">Email</label>
+          <input type="email" id="registroEmail" class="input" />
+        </div>
+
+        <div class="form-group">
+          <label for="registroPassword">Password</label>
+          <input type="password" id="registroPassword" class="input" />
+        </div>
+
+        <button id="btnRegistro" class="btn btn-dark full">Criar conta</button>
+        <p id="mensajeRegistro" class="form-message"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARRINHO -->
+  <aside id="panelCarrinho" class="cart-panel">
+    <div class="cart-header">
+      <h3>Carrinho</h3>
+      <button id="cerrarCarrinho" class="cart-close">×</button>
+    </div>
+
+    <div id="listaCarrinho" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <p>Total: <strong id="totalCarrinho">0€</strong></p>
+      <button id="btnFinalizar" class="btn btn-gold full">Finalizar compra</button>
+    </div>
+  </aside>
+
+  <div id="overlayCarrinho" class="overlay hidden"></div>
+
+  <script type="module" src="./modulo.js"></script>
+</body>
+</html>
